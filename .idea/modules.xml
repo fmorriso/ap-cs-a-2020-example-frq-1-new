@@ -2,7 +2,8 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/ArrayListExamples.iml" filepath="$PROJECT_DIR$/ArrayListExamples.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ArrayListExamples.iml" 
+	          filepath="$PROJECT_DIR$/ArrayListExamples.iml" />
     </modules>
   </component>
 </project>
